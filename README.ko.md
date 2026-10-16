@@ -1,6 +1,6 @@
 # herdr-ids
 
-[English](README.md) | 한국어
+[English](README.md) | 한국어 | [日本語](README.ja.md) | [繁體中文](README.zh-TW.md)
 
 ![herdr-ids: 사이드바의 ID, 그리고 페인을 골라 에이전트에게 넘기는 과정](docs/demo.svg)
 
@@ -135,7 +135,7 @@ herdr plugin link .
 
 `test.sh`는 `tmux`로 선택 팝업을 직접 조작해서(여러 개 선택, Ctrl+O로 다른 스페이스의 페인 이동) 확인하기 때문에 `tmux`와 `fzf`가 필요해요.
 
-릴리스할 때는 `herdr-plugin.toml`의 `version`을 올리고, 두 README의 `--ref`를 바꿔 커밋한 뒤 `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`를 실행하세요.
+릴리스할 때는 `herdr-plugin.toml`의 `version`을 올리고, 모든 README의 `--ref`를 바꿔 커밋한 뒤 `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`를 실행하세요.
 
 `docs/demo/record.sh`는 가상의 워크스페이스로 구성한 격리된 Herdr에서 `docs/demo.svg`를 다시 녹화해요(`tmux` 필요).
 

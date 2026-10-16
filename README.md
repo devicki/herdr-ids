@@ -1,6 +1,6 @@
 # herdr-ids
 
-English | [한국어](README.ko.md)
+English | [한국어](README.ko.md) | [日本語](README.ja.md) | [繁體中文](README.zh-TW.md)
 
 ![herdr-ids: ids in the sidebar, and picking a pane to hand to an agent](docs/demo.svg)
 
@@ -135,7 +135,7 @@ herdr plugin link .
 
 `test.sh` drives the picker through `tmux` (several picks, ctrl-o to a pane in another space), so it needs `tmux` and `fzf`.
 
-To release, bump `version` in `herdr-plugin.toml`, update the `--ref` in both READMEs, commit, then `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`.
+To release, bump `version` in `herdr-plugin.toml`, update the `--ref` in every README, commit, then `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`.
 
 `docs/demo/record.sh` re-records `docs/demo.svg` in an isolated Herdr with made-up workspaces (needs `tmux`).
 

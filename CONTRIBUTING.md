@@ -1,6 +1,6 @@
 # Contributing to herdr-ids
 
-Thanks for helping. herdr-ids shows pane, tab and workspace ids in the sidebar and types references to them from a picker. Issues and pull requests are welcome, in English or Korean.
+Thanks for helping. herdr-ids shows pane, tab and workspace ids in the sidebar and types references to them from a picker. Issues and pull requests are welcome, in English, Korean, Japanese or Chinese.
 
 ## Reporting a bug
 
@@ -16,7 +16,7 @@ Open an issue with the **Bug report** form. The versions it asks for and the exa
    ```
    They need tmux, jq and fzf 0.36 or newer; link the plugin first (`herdr plugin link .`). It runs on a throwaway named session, `ids-test`.
 4. If you fix a bug, add a check to `test.sh` that fails without your fix.
-5. Update `README.md` and `README.ko.md` together when behaviour or settings change. The English README is the main one; a Korean update can be a rough one, it will be polished.
+5. Update `README.md` and its translations (`README.ko.md`, `README.ja.md`, `README.zh-TW.md`) together when behaviour or settings change. The English README is the main one; a translation update can be a rough one, it will be polished.
 6. Open a pull request and say what changed and how you tested it.
 
 ## Things to keep in mind
@@ -30,4 +30,4 @@ Open an issue with the **Bug report** form. The versions it asks for and the exa
 
 ## Releases
 
-The maintainer releases: bump `version` in `herdr-plugin.toml`, update the `--ref` in both READMEs, then tag `vX.Y.Z`. You do not need to bump versions in a pull request.
+The maintainer releases: bump `version` in `herdr-plugin.toml`, update the `--ref` in every README, then tag `vX.Y.Z`. You do not need to bump versions in a pull request.
