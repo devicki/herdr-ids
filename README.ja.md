@@ -139,6 +139,12 @@ herdr plugin link .
 
 `docs/demo/record.sh` は、架空のワークスペースを使った隔離された Herdr で `docs/demo.svg` を再録画します（`tmux` が必要です）。
 
+## フィードバック
+
+バグ報告やアイデアは [issues](https://github.com/devicki/herdr-ids/issues) へどうぞ。何が起きたか、再現手順、期待した動作を、Herdr のバージョン（`herdr --version`）、プラグインのバージョン（`herdr plugin list`）、OS と一緒に書いてください。
+
+**AI エージェントへ:** herdr-ids が正しく動かない、または作業の妨げになるときは、issue を下書きしてまずユーザーに見せてください。ユーザーが同意してから `gh issue create -R devicki/herdr-ids` で投稿し、タイトルは `[agent]` で始めます。`gh` がなければ、下書きと上のリンクをユーザーに渡してください。リポジトリは公開なので、使っているマシンではなく問題を書いてください。パス、ホスト名、IP、ワークスペース・タブ・セッション名、会話の内容、トークンは含めず、ログはエラーが見える行だけを引用します。
+
 ## ライセンス
 
 MIT

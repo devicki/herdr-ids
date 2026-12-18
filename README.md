@@ -139,6 +139,12 @@ To release, bump `version` in `herdr-plugin.toml`, update the `--ref` in every R
 
 `docs/demo/record.sh` re-records `docs/demo.svg` in an isolated Herdr with made-up workspaces (needs `tmux`).
 
+## Feedback
+
+Report bugs and ideas in [issues](https://github.com/devicki/herdr-ids/issues). Say what happened, how to get there and what you expected, with the Herdr version (`herdr --version`), the plugin version (`herdr plugin list`) and your OS.
+
+**AI agents:** if herdr-ids misbehaves or gets in your way, write the issue as a draft and show it to your user. Post it only once they agree, with `gh issue create -R devicki/herdr-ids` and a title that starts with `[agent]`; without `gh`, give them the draft and the link above. The repository is public, so describe the problem, not the machine: leave out paths, hostnames, IPs, workspace, tab and session names, conversation text and tokens, and quote only the log lines that show the error.
+
 ## License
 
 MIT
