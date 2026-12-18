@@ -23,7 +23,7 @@ Herdr 沒有內建可在側邊欄顯示 ID 的 token。這個外掛會把 ID 回
 在每一台要標示窗格的機器或帳號上執行：
 
 ```sh
-herdr plugin install devicki/herdr-ids --ref v0.6.2
+herdr plugin install devicki/herdr-ids --ref v0.6.3
 ```
 
 `--ref` 會固定安裝的版本。省略它則會改為追蹤 `main`。所有版本都列在 [tags](https://github.com/devicki/herdr-ids/tags)。
@@ -112,7 +112,7 @@ fzf_opts = --border=rounded --color=hl:#7aa2f7 --preview-window=down,40%
 Herdr 沒有更新命令；請用新的標籤重新安裝。重新安裝後，`pick.conf` 與啟用狀態都會保留，`herdr plugin list` 會顯示已安裝的版本。
 
 ```sh
-herdr plugin install devicki/herdr-ids --ref v0.6.2 --yes
+herdr plugin install devicki/herdr-ids --ref v0.6.3 --yes
 herdr plugin uninstall devicki.ids
 ```
 

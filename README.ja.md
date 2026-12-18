@@ -23,7 +23,7 @@ Herdr には ID をサイドバーに表示する組み込みトークンがあ�
 ID を表示したいペインがあるマシンやアカウントごとに、次を実行します。
 
 ```sh
-herdr plugin install devicki/herdr-ids --ref v0.6.2
+herdr plugin install devicki/herdr-ids --ref v0.6.3
 ```
 
 `--ref` はリリースを固定します。省略すると `main` を追従します。リリース一覧は [tags](https://github.com/devicki/herdr-ids/tags) にあります。
@@ -112,7 +112,7 @@ fzf_opts = --border=rounded --color=hl:#7aa2f7 --preview-window=down,40%
 Herdr にはアップデートコマンドがないため、新しいタグで再インストールしてください。再インストールしても `pick.conf` と有効/無効の状態は保持されます。インストール済みのバージョンは `herdr plugin list` で確認できます。
 
 ```sh
-herdr plugin install devicki/herdr-ids --ref v0.6.2 --yes
+herdr plugin install devicki/herdr-ids --ref v0.6.3 --yes
 herdr plugin uninstall devicki.ids
 ```
 
